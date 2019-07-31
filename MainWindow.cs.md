@@ -1,4 +1,4 @@
-*Note: This document is a work in progress and may be incomplete, inaccurate or hard to read in some areas*
+***Note: This document is a work in progress and may be incomplete, inaccurate or hard to read in some areas***
 
 MainWindow.cs is main window of the program, the bulk of the code is stored here. Because of this, the code is also very messy. So most of the main functions are laid out here.
 
