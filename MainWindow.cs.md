@@ -12,7 +12,7 @@ Each control on the editor for each property (textbox, checkbox, etc) is automat
 
 Since the property name labels come from the class objects rather than the Json, PascalCase is used instead of camelCase.
 
-*Note: I should consider having change the text camelCase at some point to be more accurate to the game's code, but thats going to be very clunky and rather unnecessary*
+*Note: I should consider having the editor change the text camelCase at some point to be more accurate to the game's code, but thats going to be very clunky and rather unnecessary*
 
 ### Updating functions
 Each tab has it's own functions for updating, loading and displaying values
