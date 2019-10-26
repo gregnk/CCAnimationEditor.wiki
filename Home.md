@@ -4,3 +4,6 @@ Right now this is mostly a work in progress, so some pages may be missing or inc
 
 ## UI Files
 [MainWindow.cs](https://github.com/gregnk/CCAnimationEditor/wiki/MainWindow.cs)
+
+## Other Documentation
+[VS Task list designations](https://github.com/gregnk/CCAnimationEditor/wiki/VS-Task-list-designations)
