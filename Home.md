@@ -2,8 +2,12 @@ Welcome to the CCAnimationEditor wiki. Here you can find documentation as to how
 
 Right now this is mostly a work in progress, so some pages may be missing or incomplete.
 
-## UI Files
+## Editor Docs
+(Being worked on)
+
+## Code Docs
+### UI Files
 [MainWindow.cs](https://github.com/gregnk/CCAnimationEditor/wiki/MainWindow.cs)
 
-## Other Documentation
+### Other Documentation
 [VS Task list designations](https://github.com/gregnk/CCAnimationEditor/wiki/VS-Task-list-designations)
