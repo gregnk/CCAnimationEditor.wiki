@@ -44,7 +44,7 @@
 
 ### Arrays
 
-![](http://gregnk.com/images/Screenshots/CCAnimationEditor/AnimationsArraysLabel.png)
+![](http://gregnk.com/images/Screenshots/CCAnimationEditor/AnimationsArraysLabeled.png)
 
 Arrays are edited on their own page <!-- THIS WILL CHANGE WITH v0.3 -->, some arrays have fixed sizes dependent on other values (such as the amount of directions)
 
