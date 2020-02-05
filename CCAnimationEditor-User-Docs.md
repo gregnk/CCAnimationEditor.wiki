@@ -46,5 +46,5 @@
 
 ![](http://gregnk.com/images/Screenshots/CCAnimationEditor/AnimationsArraysLabeled.png)
 
-Arrays are edited on their own page <!-- THIS WILL CHANGE WITH v0.4 -->, some arrays have fixed sizes dependent on other values (such as the amount of directions)
+Arrays are edited on their own page <!-- THIS WILL CHANGE WHEN UI-REVAMP IS DONE -->, some arrays have fixed sizes dependent on other values (such as the amount of directions)
 
