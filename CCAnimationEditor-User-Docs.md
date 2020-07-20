@@ -2,15 +2,6 @@
 
 ![](http://gregnk.com/images/Screenshots/CCAnimationEditor/AnimationsLabeled.png)
 
-### Animation Preview Controls
-
-* **Frame** The current frame of the animation
-* **Dir** The direction of the animation
-* **Speed** The playback speed (does not affect in-game playback speed)
-
-* **Toggle BG** Toggles the preview background colour between black and white
-* **Play/Pause** Controls the animation playback
-
 ## Sheet editor
 
 ![](http://gregnk.com/images/Screenshots/CCAnimationEditor/Sheets.png)
@@ -48,8 +39,11 @@
 ### Animation player
 
 * **Frame** The frame the animation preview is currently on
-* **Dir** The mouse angle the animation is being played at
-* **Speed** The speed multiplier for playing animation
+* **Dir** The mouse angle (direction) the animation is being played at
+* **Speed** The speed multiplier for playing animation (does not affect in-game playback speed)
+
+* **Toggle BG** Toggles the preview background colour between black and white
+* **Play/Pause** Controls the animation playback
 
 ### Arrays
 
