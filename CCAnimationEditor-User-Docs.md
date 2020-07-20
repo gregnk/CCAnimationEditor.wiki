@@ -6,7 +6,7 @@
 
 * **Frame** The current frame of the animation
 * **Dir** The direction of the animation
-* **Dir** the playback speed (does not affect in-game playback speed)
+* **Speed** the playback speed (does not affect in-game playback speed)
 
 ## Sheet editor
 
