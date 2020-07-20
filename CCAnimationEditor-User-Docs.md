@@ -41,7 +41,6 @@
 * **Frame** The frame the animation preview is currently on
 * **Dir** The mouse angle (direction) the animation is being played at
 * **Speed** The speed multiplier for playing animation (does not affect in-game playback speed)
-
 * **Toggle BG** Toggles the preview background colour between black and white
 * **Play/Pause** Controls the animation playback
 
