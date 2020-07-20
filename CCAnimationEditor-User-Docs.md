@@ -6,7 +6,10 @@
 
 * **Frame** The current frame of the animation
 * **Dir** The direction of the animation
-* **Speed** the playback speed (does not affect in-game playback speed)
+* **Speed** The playback speed (does not affect in-game playback speed)
+
+* **Toggle BG** Toggles the preview background colour between black and white
+* **Play/Pause** Controls the animation playback
 
 ## Sheet editor
 
